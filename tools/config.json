@@ -1,0 +1,33 @@
+{
+ "n": 3565,
+ "name": "Flash & Studio Light Shoot Planner",
+ "function": "plans a studio frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#fde68a",
+ "layout": "ledger",
+ "port": 35650,
+ "defaults": [
+  180.0,
+  6.0,
+  12.0,
+  15.0
+ ],
+ "result": [
+  82.8,
+  30.0,
+  10.8,
+  130.43
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M66 8 L28 68 H56 L46 112 L92 48 H62Z\" fill=\"#fde68a\"/><circle cx=\"60\" cy=\"60\" r=\"52\" fill=\"none\" stroke=\"#fde68a\" stroke-width=\"5\" stroke-dasharray=\"10 8\" opacity=\".65\"/></svg>"
+}
